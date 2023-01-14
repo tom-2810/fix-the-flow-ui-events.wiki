@@ -80,4 +80,4 @@ Eén enkele klik laat dit element enorm schrikken. Het zet zich schrap en vliegt
 
 ![20230114_193451](https://user-images.githubusercontent.com/112861614/212491623-c20a6ef5-9c64-4352-8071-32dfc4848e6d.jpg)
 
-Met een druk op de spatiebalk veranderd de achtergrond in een rustig kleurverloop.
+Met een subtiele druk op de spatiebalk veranderd de achtergrond in een rustig kleurverloop.

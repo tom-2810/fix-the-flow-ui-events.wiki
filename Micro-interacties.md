@@ -59,7 +59,7 @@ Zodra er op het element geklikt wordt, rekt deze uit op de y-as, waarna deze ver
 
 ![20230114_192429](https://user-images.githubusercontent.com/112861614/212491361-05f7dbba-6f7e-48a8-8d72-bb82c5c14f5d.jpg)
 
-Dit element trekt als eerste de aandacht, omdat het een pulse effect heeft direct na het laden. Door op het element te klikken verdwijnt deze animatie. Drie cirkels maken dit effect mogelijk met een kleine negatieve vertraging in vergelijking met elkaar.
+Dit element trekt als eerste de aandacht, omdat het een pulse effect heeft direct na het laden. Door op het element te klikken verdwijnt deze animatie. Drie cirkels maken dit effect mogelijk met een kleine negatieve vertraging in vergelijking tot elkaar.
 
 
 # 10. Grow

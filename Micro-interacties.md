@@ -66,7 +66,7 @@ Dit element trekt als eerste de aandacht, omdat het een pulse effect heeft direc
 
 ![20230114_192824](https://user-images.githubusercontent.com/112861614/212491438-be324f8c-5661-40e5-aed5-2b6db248e34d.jpg)
 
-Twee snelle kliks achter elkaar maakt dit element groter en draait deze ook nog eens tot 180 graden om! Vervolgens hersteld het zich weer naar originele staat.
+Twee vlugge kliks achterelkaar maakt dit element groter en draait deze ook nog eens tot 180 graden om! Vervolgens hersteld het zich weer naar originele staat.
 
 
 # 11. Fly
